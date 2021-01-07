@@ -19,5 +19,4 @@ styled-components
 
 react-native-status-bar-height
 
-![](src/assets/Demogithub/Demo1.gif)
 
